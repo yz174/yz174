@@ -1,8 +1,8 @@
 {
   "username": "yz174",
-  "generated_at": "2026-12-06T15:34:49+00:00",
+  "generated_at": "2026-12-07T19:06:55+00:00",
   "from": "2025-12-07",
-  "to": "2026-12-06",
+  "to": "2026-12-07",
   "days": [
     {
       "date": "2025-12-07",
@@ -1826,15 +1826,20 @@
     },
     {
       "date": "2026-12-06",
+      "count": 4,
+      "level": 1
+    },
+    {
+      "date": "2026-12-07",
       "count": 2,
       "level": 1
     }
   ],
   "stats": {
-    "total": 3616,
-    "active_days": 252,
-    "current_streak": 119,
-    "longest_streak": 119,
+    "total": 3620,
+    "active_days": 253,
+    "current_streak": 120,
+    "longest_streak": 120,
     "best_day": {
       "date": "2026-08-06",
       "count": 99
@@ -1890,7 +1895,7 @@
       },
       {
         "month": "2026-12",
-        "total": 51
+        "total": 55
       }
     ]
   }
